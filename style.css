@@ -1,0 +1,60 @@
+body,html{
+    background-color: black;
+    text-align: center;
+    color: #FFF;
+    height: 100%;
+    margin: 0;
+}
+#container{
+    height: 100%;
+   /* background-image:url(image-s/fundo.png) ;
+    background-position: center;
+    background-size:cover ;*/ 
+}
+h1,h2,h3, #selectGame{
+    font-family: "Roboto",sans-serif;
+font-weight: 1300;
+}
+h1 {
+    font-size: 40px;
+}
+#selectGame {
+    margin-bottom: 20px;
+}
+#cardsBox {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(110px,1fr));
+    max-width: 680px;
+    margin: 0 auto;
+}
+.card{
+    height: 150px;
+    width: 110px;
+    cursor: pointer;
+margin: 0 auto;}
+.cardBack {
+height: 100%;
+width: 100%;
+background-color:#e1e0e0 ;
+border: solid 1px #c1bfbf;
+border-radius: 5px;
+}
+.cardFront {
+height: 100%;
+width: 100%;
+border: solid 1px #c1bfbf;
+border-radius: 5px;
+}
+.show {
+display: flex;
+}
+.hidden {
+display: none;
+}
+.match
+{
+    opacity: 0.51;
+    outline: 5px solid rgba(216, 21, 216, 0.719);
+outline-offset: -5px;
+}
